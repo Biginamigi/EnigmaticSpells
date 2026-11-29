@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spells</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+    <header>
+        <h1>Copy spells for Enigmatic Skies modpack</h1>
+        <h3>Click on box to copy spell</h3>
+    </header>
+    <main>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/1WNzQrCMBCE32XOOahQkDyHN5GyxqWNJJuyTQQpeXfXn4unGWaG+TaspckNfusOyiEuDH8G6TpKaQ+m5qf0XOaxlhZmuE/DiTNLpfTrQpF7Ux4rq1IUXBwW0hpD4lPMnKLwFyCUzcFuQklFLUQ09h/OztZKUm1kg8MwOExvdbjC74+73l/iasRztAAAAA==')">
+            <h2>Conjure Aether Dirt</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > </p>
+        </article>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/1WOQQvCMAyF/0vOPagwkP4ObyIj1rhV0rRkrTDG/rtRd9kpIe97eW+BKTd5gF9WB0ohFgJ/BdSpl9zehM0PPJexr7mFEdxPIaZEUpE3LWR5NaW+kipG2ai9H1Ph+Jzh5qCg1hiYLjERR6F/uGCyDcwcMme1I0TrtXtlQVNFqQYZcOo6B8N3OriDP54P6/oBuSHov9AAAAA=')">
+            <h2>Conjure Icestone</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > <span class="orange">Amplify</span></p>
+        </article>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/22OwQrCMBBE/2XPOahQkHyHN5GyxrWNJJuQbAql9N9dtZeCpx3mzSyzQE2NH2CX1UAh5zOBvQKW2nNqE2GzQ5jz2EtqbgTzJRQoEguGjbnEr1aoFyoFPW+pfR9jDv45/2U1UhC4GchYxLtAF6+OZ/rNYoyqQKsuhVTUBK+Ld490QhVk0ZAGTl1nYPhcA3ewx/NhXd8eYx3T6gAAAA==')">
+            <h2>Conjure Holystone</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > <span class="orange">Amplify</span> > <span class="green">Smelt</span></p>
+        </article>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/1WOwQrCQAxE/2XOe1ChIPsd3kRKXEO7ss2W7K4gpf9u1F56Ssi8ycyCkps84JfVQTnEmeGvIC295PZian5I73nsa25hhPspnHhiqZQ2LWR5NuW+sipF2ai9P2grI24OM2mNIfElTpyi8D9aaLINZg05ZbUjorXaPbKYUkmqQQacus5h+E6HO/zxfFjXD2pTkozOAAAA')">
+            <h2>Conjure Cold Aerocloud</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > <span class="green">Crush</span></p>
+        </article>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/22OwQrCMAyG3yXnHlQYSJ/Dm8iINW6VNi1pOxhj727UXQaeEvL9f/gWKKnxA+yyGhByPhPYK6CUnlObCJsdwpzHvqbmRjBfQoEiccWwMZf41YT6SiLoeUvt+xhz8M/5L3PSygg3Axmlehfo4iMFz/TTYoy6gVZdCkn0CF6Nd49UoVTkqiENnLrOwPCZBu5gj+fDur4BFoTJrOoAAAA=')">
+            <h2>Conjure Quicksoil</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > <span class="orange">Amplify</span> > <span class="green">Crush</span></p>
+        </article>
+        <article class="spell" onclick="copySpell('H4sIAAAAAAAA/32OwQrCMAyG3yXnHlQQpM/hTWTEGrdKmpasFcbYuxt1l108JeT7//DNMOYmd/Dz4kApxELgL4A6dpLbi7D5nqcydDW3MID7EmJKJBV5ZSHLsyl1lVQxypra9jEVjo/pL7s6KKg1BqZzTMRR6CcmmGwDK4fMWe0I0Zw3r0xirCjVQhY4HI8O+s90cAO/P+2W5Q1vcNUk7AAAAA==')">
+            <h2>Conjure Aerogel</h2>
+            <p><span class="purple">Touch</span> > <span class="green">Conjure Terrain</span> > <span class="orange">Amplify</span> > <span class="orange">Amplify</span></p>
+        </article>
+        <article class="spell" onclick="copySpell('')">
+            <h2></h2>
+            <p></p>
+        </article>
+    </main>
+    <script>
+        const copySpell = (data) => {
+            navigator.clipboard.writeText(data);
+
+            const h = Math.round(Math.random() * window.innerHeight-20)
+            const w = Math.round(Math.random() * window.innerWidth-20)
+            let scale = Math.round(Math.random() * 300) / 100
+            if(scale < 0.75){
+                scale = 0.75
+            }
+            const rotation = Math.round(Math.random() * 360)
+
+
+            const div = document.createElement("div")
+            div.classList.add("dymek")
+            div.style.top = `${h}px`
+            div.style.insetInlineStart = `${w}px`
+            div.style.scale = scale
+            div.style.rotate = `${rotation}deg`
+            const p = document.createElement("p")
+            p.innerHTML = "Copied to Clipboard!"
+            div.appendChild(p)
+            document.body.appendChild(div)
+            setTimeout(() => {
+                document.body.removeChild(div)
+            }, 1500);
+        }
+    </script>    
+</body>
+
+</html>
